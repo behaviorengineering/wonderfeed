@@ -80,3 +80,11 @@ When reviewing or checking Go on control-plane API packages (`pkg/provider`, `pk
 - Do not edit on `main` / `master` / `develop` / `trunk`; create or stay on a feature branch.
 - If the current branch already has an open PR, ask whether to continue that PR or merge first before starting a sibling branch.
 - Commit only when the human asks. Do not push unless asked.
+
+## SonarCloud
+
+This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_wonderfeed`.
+
+SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
+
+This repository has no `providers/switchyard` submodule, so the Switchyard `sonar.exclusions` entry does not apply.
