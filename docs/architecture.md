@@ -55,7 +55,7 @@ flowchart TD
 | YouTube embed chrome and related videos | YouTube platform | Not fully removable via embed params |
 | Premium / ad-free entitlement | Signed-in YouTube session in the playback browser | Separate from Wonderfeed curation |
 
-**Rule:** do not write Wonderfeed brand, private paths, or family policy into `providers/ytzero`. Prefer host adapters and docs. See `.cursor/rules/repository-boundaries.mdc`.
+**Rule:** do not write Wonderfeed brand, private paths, or family policy into `providers/ytzero`. Prefer host adapters and docs. See the `repository-boundaries` rule in the cursor-packs plugin.
 
 ## Layers (conceptual)
 
