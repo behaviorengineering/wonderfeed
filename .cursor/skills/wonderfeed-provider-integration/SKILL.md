@@ -21,8 +21,8 @@ Related:
 - [docs/decisions/0001-ytzero-provider.md](../../../docs/decisions/0001-ytzero-provider.md)
 - [docs/operator-ytzero.md](../../../docs/operator-ytzero.md)
 - `.cursor/skills/wonderfeed-ytzero-ops/SKILL.md` (run/customize from host)
-- `.cursor/rules/repository-boundaries.mdc`
-- `.cursor/skills/sync-submodules-after-merge/`
+- rule `repository-boundaries` (cursor-packs plugin)
+- skill `sync-submodules-after-merge` (cursor-packs plugin)
 
 ## Core constraints
 

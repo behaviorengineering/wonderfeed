@@ -20,7 +20,7 @@ Related:
 - [docs/cloudflare.md](../../../docs/cloudflare.md) (remote HTTPS via Tunnel; not part of local serve)
 - [docs/decisions/0001-ytzero-provider.md](../../../docs/decisions/0001-ytzero-provider.md)
 - `.cursor/skills/wonderfeed-provider-integration/SKILL.md`
-- `.cursor/skills/process-compose-docker/SKILL.md` (timed Docker probe; no volume wipe on down)
+- skill `process-compose-docker` from the cursor-packs plugin (timed Docker probe; no volume wipe on down)
 
 ## Core constraints
 

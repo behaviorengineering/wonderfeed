@@ -20,12 +20,13 @@ Wonderfeed is the **host product**. Provider code lives under `providers/` as se
 | Editing `providers/`, pins, no product spill, control-plane API scope | [.cursor/skills/wonderfeed-provider-integration/SKILL.md](.cursor/skills/wonderfeed-provider-integration/SKILL.md) |
 | `make serve`, Postgres, compose, backups, health | [.cursor/skills/wonderfeed-ytzero-ops/SKILL.md](.cursor/skills/wonderfeed-ytzero-ops/SKILL.md) |
 
-Shared pack skills (golang-quality, process-compose-docker, and so on) live under `.cursor/packs/shared/` and are soft-linked into `.cursor/skills/`. Edit packs only via [edit-cursor-packs](.cursor/skills/edit-cursor-packs/SKILL.md).
+Shared rules and skills (golang-quality, process-compose-docker, and so on) come from the [cursor-packs](https://github.com/xynova/cursor-packs) Cursor plugin, not from this repository. Install the plugin before working here, and make changes to shared skills in that repository.
 
 ## Setup and local stack
 
 ```bash
 git submodule update --init --recursive
+lefthook install          # git hooks: refuse commits on main, format Go
 make build
 make init                 # ~/.config/wonderfeed/config.yaml (operatorconfig: env/keyring/SOPS)
 make provider-up          # or: make serve
