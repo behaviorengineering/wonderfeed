@@ -102,7 +102,7 @@ Optional S3-compatible upload (R2/B2/MinIO) uses `WONDERFEED_BACKUP_S3_*` in `.e
 ## Operator config and control plane
 
 Run `wonderfeed init` (or `make init`) to create `~/.config/wonderfeed/config.yaml`
-(mode `0600`). Config discovery uses [operatorconfig](https://github.com/behaviorengineering/operatorconfig)
+(mode `0600`). Config discovery uses [operatorconfig](https://github.com/xynova-engineering/operatorconfig)
 (`WONDERFEED_CONFIG` or `--config`, then `~/.config/wonderfeed/config.yaml`, then `./config.yaml`).
 
 The `secrets:` list in config names env vars resolved in order: process environment,
