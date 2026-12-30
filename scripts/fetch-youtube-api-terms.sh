@@ -7,7 +7,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DIR="$ROOT/docs/legal/youtube-api"
 MANIFEST="$DIR/manifest.json"
 SNAP="$DIR/snapshots"
-UA="WonderfeedLegalRefresh/1.0 (+https://github.com/behaviorengineering/wonderfeed; terms tracking)"
+UA="WonderfeedLegalRefresh/1.0 (+https://github.com/xynova-labs/wonderfeed; terms tracking)"
 
 if [[ ! -f "$MANIFEST" ]]; then
   echo "missing manifest: $MANIFEST" >&2
