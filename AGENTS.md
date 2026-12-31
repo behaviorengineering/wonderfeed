@@ -84,7 +84,7 @@ When reviewing or checking Go on control-plane API packages (`pkg/provider`, `pk
 
 ## SonarCloud
 
-This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_wonderfeed`.
+This repository is scanned by SonarCloud. The SonarCloud organization is `xynova-labs`. The project key is `xynova-labs_wonderfeed`.
 
 SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
 
