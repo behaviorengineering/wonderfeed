@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // ParentAuth middleware requires a bearer token when ParentAuthKey is non-empty.

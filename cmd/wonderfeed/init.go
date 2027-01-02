@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/behaviorengineering/wonderfeed/internal/config"
+	"github.com/xynova-labs/wonderfeed/internal/config"
 )
 
 func runInit(args []string, stdout, stderr io.Writer) int {

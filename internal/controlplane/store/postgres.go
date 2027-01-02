@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane"
 )
 
 // Clock returns the current time; inject for tests.

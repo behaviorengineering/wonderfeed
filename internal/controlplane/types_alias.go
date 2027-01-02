@@ -1,6 +1,6 @@
 package controlplane
 
-import cp "github.com/behaviorengineering/wonderfeed/pkg/controlplane"
+import cp "github.com/xynova-labs/wonderfeed/pkg/controlplane"
 
 // Domain types re-exported from the public package for host implementation code.
 type (

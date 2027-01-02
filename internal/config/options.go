@@ -3,7 +3,7 @@ package config
 import (
 	"strings"
 
-	"github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	"github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 )
 
 // AppName is the XDG config directory and keyring service id.

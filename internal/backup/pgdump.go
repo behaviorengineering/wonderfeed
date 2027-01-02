@@ -7,7 +7,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // DumpPostgres runs pg_dump inside the configured Docker container.

@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane"
 )
 
 // Handler serves parent control-plane routes.
@@ -83,7 +83,7 @@ type updatePolicyBody struct {
 }
 
 type addAllowlistBody struct {
-	ExpectedVersion int64 `json:"expected_version"`
+	ExpectedVersion int64  `json:"expected_version"`
 	Provider        string `json:"provider"`
 	ExternalID      string `json:"external_id"`
 	ChannelID       string `json:"channel_id"`

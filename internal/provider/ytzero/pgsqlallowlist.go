@@ -6,10 +6,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/pkg/provider"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/pkg/provider"
 )
 
 // PgAllowlistSync writes YT Zero YouTube channel follows directly in PostgreSQL.

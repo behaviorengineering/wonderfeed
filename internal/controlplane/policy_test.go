@@ -3,7 +3,7 @@ package controlplane
 import (
 	"testing"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 func TestValidatePolicyDailyMinutes(t *testing.T) {

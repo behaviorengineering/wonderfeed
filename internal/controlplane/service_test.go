@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/pkg/provider"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/pkg/provider"
 )
 
 type fakeProvider struct {

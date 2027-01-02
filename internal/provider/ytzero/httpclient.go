@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
 	"github.com/failsafe-go/failsafe-go"
 	"github.com/failsafe-go/failsafe-go/circuitbreaker"
 	"github.com/failsafe-go/failsafe-go/retrypolicy"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // HTTPDoer performs a single HTTP round trip.

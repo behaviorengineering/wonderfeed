@@ -9,7 +9,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // StatusReport is operator-facing provider status.

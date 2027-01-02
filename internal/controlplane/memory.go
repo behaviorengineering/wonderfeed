@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // MemoryStore is an in-process Store for unit tests and local smoke paths.

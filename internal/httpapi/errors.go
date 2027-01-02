@@ -6,7 +6,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 type errorBody struct {
