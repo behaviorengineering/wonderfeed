@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // HealthClient calls the provider health endpoint over HTTP.

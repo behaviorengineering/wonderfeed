@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/internal/provider/ytzero"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/provider/ytzero"
 )
 
 const (

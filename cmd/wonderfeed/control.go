@@ -12,11 +12,11 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/config"
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane"
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane/store"
-	"github.com/behaviorengineering/wonderfeed/internal/httpapi"
-	"github.com/behaviorengineering/wonderfeed/internal/provider/ytzero"
+	"github.com/xynova-labs/wonderfeed/internal/config"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane/store"
+	"github.com/xynova-labs/wonderfeed/internal/httpapi"
+	"github.com/xynova-labs/wonderfeed/internal/provider/ytzero"
 )
 
 func runControl(args []string, stdout, stderr io.Writer) int {

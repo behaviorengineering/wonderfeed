@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane"
-	"github.com/behaviorengineering/wonderfeed/pkg/provider"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane"
+	"github.com/xynova-labs/wonderfeed/pkg/provider"
 )
 
 type okProvider struct{}

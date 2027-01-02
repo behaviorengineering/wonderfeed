@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // Manifest describes one backup archive.

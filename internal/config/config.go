@@ -7,10 +7,10 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	"github.com/behaviorengineering/wonderfeed/internal/config/template"
-	"github.com/behaviorengineering/wonderfeed/internal/controlplane"
+	"github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/config/template"
+	"github.com/xynova-labs/wonderfeed/internal/controlplane"
 )
 
 // InitOptions controls wonderfeed init behavior.
@@ -53,7 +53,7 @@ type FileConfig struct {
 	DatabaseURL   string                  `yaml:"database_url"`
 	ParentAuthKey string                  `yaml:"parent_auth_key"`
 	ControlPlane  ControlPlaneSection     `yaml:"control_plane"`
-	Provider      ProviderSection           `yaml:"provider"`
+	Provider      ProviderSection         `yaml:"provider"`
 }
 
 // ControlPlaneSection holds HTTP API settings.

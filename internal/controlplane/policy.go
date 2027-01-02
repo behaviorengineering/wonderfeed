@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
-	cp "github.com/behaviorengineering/wonderfeed/pkg/controlplane"
-	"github.com/behaviorengineering/wonderfeed/pkg/provider"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
+	cp "github.com/xynova-labs/wonderfeed/pkg/controlplane"
+	"github.com/xynova-labs/wonderfeed/pkg/provider"
 )
 
 var youtubeChannelID = regexp.MustCompile(`^UC[\w-]{22}$`)

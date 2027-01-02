@@ -8,8 +8,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
 	"github.com/jackc/pgx/v5/pgxpool"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 //go:embed migrations/*.sql

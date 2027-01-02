@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/backup"
-	"github.com/behaviorengineering/wonderfeed/internal/provider/ytzero"
+	"github.com/xynova-labs/wonderfeed/internal/backup"
+	"github.com/xynova-labs/wonderfeed/internal/provider/ytzero"
 )
 
 // version is overridden at link time with -ldflags "-X main.version=...".

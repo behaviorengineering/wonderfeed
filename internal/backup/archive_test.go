@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/internal/backup"
+	"github.com/xynova-labs/wonderfeed/internal/backup"
 )
 
 func TestArchiveRoundTripExcludesMedia(t *testing.T) {

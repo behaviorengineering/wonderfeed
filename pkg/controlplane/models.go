@@ -4,7 +4,7 @@ package controlplane
 import (
 	"time"
 
-	"github.com/behaviorengineering/wonderfeed/pkg/provider"
+	"github.com/xynova-labs/wonderfeed/pkg/provider"
 )
 
 // SyncStatus is the provider synchronization state for a desired policy.

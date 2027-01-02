@@ -9,7 +9,7 @@ import (
 
 	"filippo.io/age"
 
-	"github.com/behaviorengineering/wonderfeed/internal/apperr"
+	"github.com/xynova-labs/wonderfeed/internal/apperr"
 )
 
 // EnsureAgeIdentity creates an age identity file when missing and returns its recipient.
